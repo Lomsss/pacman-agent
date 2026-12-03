@@ -1,0 +1,10 @@
+libpac.*
+src/*_check
+ck/
+*.f32
+*.bin
+# Contest data and imitations of other teams: rebuilt locally (README), not published.
+games.bin
+games.json
+clones/
+styles/
