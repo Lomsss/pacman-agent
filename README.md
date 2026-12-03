@@ -9,6 +9,7 @@ CyberPakmen is a two-agent Python team for the inter-university Pacman Capture-t
 - **Raiding.** The agent prices routes using travel distance and estimated danger. It weighs opportunities to collect food against escape routes, capsules and the need to return with what it carries.
 - **Interception.** The defender uses observations and tracked opponent positions to cover exits and intercept intruders. A teammate can change roles when the position calls for it.
 - **Opponent tracking.** A paired comparison led the team to keep position tracking enabled and make one-turn opponent forecasting optional. Set `lookahead=1` in the team options to evaluate that alternative. [Decision commit](https://github.com/Lomsss/pacman-agent/commit/db2c5fdd39e823346bcfb4ea8f9df0ab177cb1ff)
+- **Learned step choice.** On the contest's random boards, a small network trained by self-play in a C++ copy of the game picks each step, with the engine's planned move as one of its inputs. In 320 real-engine games against stand-ins for the strongest contest teams it raised the win rate from 69% to 98%. [Agent guide, section 2.9](docs/AGENT.md) · [Training](training/README.md)
 
 The contest entry lives in [my_team.py](my_team.py). The [agent guide](docs/AGENT.md) explains the search costs, partial observations, role assignment and later refinements. Earlier agents, sparring opponents and contest-team proxies live on separate branches.
 
