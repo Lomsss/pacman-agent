@@ -2,7 +2,7 @@
 
 CyberPakmen is a two-agent Python team for the inter-university Pacman Capture-the-Flag competition. One agent starts as a Raider and the other as a Sentinel. Both can switch between collecting food, bringing it home and defending against an invader as the game changes.
 
-**Tournament champions, 4 December 2026.** CyberPakmen won the UPF–University of Ljubljana Pacman Capture-the-Flag tournament. The competition involved 49 teams overall, with 33 teams participating in the final run. The field included bachelor’s and master’s students from both universities. [Competition announcement](https://beta1920.fri.uni-lj.si/sl/novice/novica/pacman-capture-flag-202627)
+**Tournament champions, 4 December 2026.** CyberPakmen won the UPF–University of Ljubljana Pacman Capture-the-Flag tournament. The competition involved 49 teams overall, with 33 teams participating in the final run. The field included bachelor’s and master’s students from both universities. [Competition announcement](https://fri.uni-lj.si/sl/novice/novica/pacman-capture-flag-202627)
 
 ## Decisions on the board
 
